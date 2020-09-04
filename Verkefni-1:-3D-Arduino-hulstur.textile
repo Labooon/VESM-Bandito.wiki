@@ -1,0 +1,5 @@
+Þetta er hulstur eða kassi til að halda Arduino uno, kassinn er opinn á stöðum sem þarf að vera op á.
+
+ Það eru göt á Arduino og þarf að setja súlur eða hnappa eða eitthvað slíkt til að fara æi gegnum þessi göt
+til að hann komi ekki beint við kassan sjálfan.
+
