@@ -1,5 +1,16 @@
 Þetta er hulstur eða kassi til að halda Arduino uno, kassinn er opinn á stöðum sem þarf að vera op á.
 
- Það eru göt á Arduino og þarf að setja súlur eða hnappa eða eitthvað slíkt til að fara æi gegnum þessi göt
+* Það eru göt á Arduino og þarf að setja súlur eða hnappa eða eitthvað slíkt til að fara æi gegnum þessi göt
 til að hann komi ekki beint við kassan sjálfan.
+Það þarf að passa að lokið passi á, sem er ekkert víst.
 
+*Mælingar
+
+!file:///C:/Users/super/Documents/VES/mæling%20á%20kassa.png!
+
+!file:///C:/Users/super/Documents/VES/mæling%20á%20loki.png!
+
+* Ég notaði tinkercat til að gera boxiðs, nota alsonar súlur og kassa, það þarf að passa að allt sé í réttri stærð,
+það þarf að vera nógu stórt en ekki of stórt á sama tíma.
+
+*linkur að verkefninu - https://www.tinkercad.com/things/1MZBf5e3YzT-fantastic-gaaris/edit
